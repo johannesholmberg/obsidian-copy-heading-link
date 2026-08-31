@@ -1,0 +1,24 @@
+{
+  "name": "obsidian-copy-heading-link",
+  "version": "0.1.0",
+  "description": "Copy a wikilink to the heading under the cursor, with the heading text as the alias.",
+  "author": {
+    "name": "Johannes Holmberg",
+    "email": "johannes@holmberg.io"
+  },
+  "main": "main.js",
+  "scripts": {
+    "dev": "node esbuild.config.mjs",
+    "build": "node esbuild.config.mjs production",
+    "release": "standard-version"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "builtin-modules": "^3.3.0",
+    "esbuild": "^0.20.0",
+    "obsidian": "^1.5.0",
+    "standard-version": "^9.5.0",
+    "typescript": "^5.4.0"
+  }
+}

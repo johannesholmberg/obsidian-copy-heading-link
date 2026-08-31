@@ -1,0 +1,56 @@
+{
+  "releaseCommitMessageFormat": "chore(release): v{{currentTag}}",
+  "bumpFiles": [
+    { "filename": "package.json", "type": "json" },
+    { "filename": "manifest.json", "type": "json" },
+    { "filename": "versions.json", "updater": "scripts/update-versions-json.cjs" }
+  ],
+  "types": [
+    {
+      "type": "feat",
+      "section": "✨ Features"
+    },
+    {
+      "type": "fix",
+      "section": "🐛 Fixes"
+    },
+    {
+      "type": "perf",
+      "section": "⚡ Performance"
+    },
+    {
+      "type": "chore",
+      "scope": "deps",
+      "section": "📦 Dependencies"
+    },
+    {
+      "type": "docs",
+      "hidden": true
+    },
+    {
+      "type": "style",
+      "hidden": true
+    },
+    {
+      "type": "refactor",
+      "hidden": true
+    },
+    {
+      "type": "test",
+      "hidden": true
+    },
+    {
+      "type": "build",
+      "hidden": true
+    },
+    {
+      "type": "ci",
+      "hidden": true
+    },
+    {
+      "type": "revert",
+      "section": "Reverts",
+      "hidden": true
+    }
+  ]
+}

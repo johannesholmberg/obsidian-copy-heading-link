@@ -1,0 +1,9 @@
+{
+  "id": "copy-heading-link",
+  "name": "Copy Heading Link",
+  "version": "0.1.0",
+  "minAppVersion": "1.0.0",
+  "description": "Copy a wikilink to the heading under the cursor, with the heading text as the alias.",
+  "author": "Johannes Holmberg",
+  "isDesktopOnly": false
+}
